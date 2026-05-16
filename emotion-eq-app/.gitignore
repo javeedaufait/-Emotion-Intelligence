@@ -1,0 +1,98 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# ─── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Expo ────────────────────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# EAS Build
+.easignore
+eas.json          # contains build secrets — add manually to repo if needed
+
+# ─── Generated Native Folders (Expo Managed Workflow) ────────────────────────
+/ios
+/android
+.kotlin/
+
+# ─── Build Outputs ───────────────────────────────────────────────────────────
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+build/
+
+# ─── Signing & Certificates (NEVER commit these) ─────────────────────────────
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+google-services.json
+GoogleService-Info.plist
+
+# ─── Environment Variables (NEVER commit secrets) ─────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env*.local
+*.local
+
+# ─── Metro Bundler ───────────────────────────────────────────────────────────
+.metro-health-check*
+
+# ─── Debug / Logs ────────────────────────────────────────────────────────────
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+logs/
+
+# ─── TypeScript ──────────────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ─── OS Files ────────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.pem
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ─── Editor & IDE ────────────────────────────────────────────────────────────
+# VSCode
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+
+# JetBrains (WebStorm / IntelliJ)
+.idea/
+*.iml
+
+# Vim / Emacs
+*.swp
+*.swo
+.ntvimrc
+
+# ─── Expo Router ─────────────────────────────────────────────────────────────
+app-example/
+
+# ─── Testing ─────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/

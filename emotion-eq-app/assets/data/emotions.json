@@ -1,0 +1,66 @@
+[
+  {
+    "id": "happy",
+    "name": "Happy",
+    "emoji": "😊",
+    "color": "#FFD700",
+    "bgColor": "#FFF9C4",
+    "description": "Feeling joyful and good!"
+  },
+  {
+    "id": "sad",
+    "name": "Sad",
+    "emoji": "😢",
+    "color": "#4A90D9",
+    "bgColor": "#E3F2FD",
+    "description": "Feeling unhappy or down."
+  },
+  {
+    "id": "angry",
+    "name": "Angry",
+    "emoji": "😡",
+    "color": "#E53935",
+    "bgColor": "#FFEBEE",
+    "description": "Feeling upset or mad."
+  },
+  {
+    "id": "surprised",
+    "name": "Surprised",
+    "emoji": "😲",
+    "color": "#9C27B0",
+    "bgColor": "#F3E5F5",
+    "description": "Feeling shocked or amazed!"
+  },
+  {
+    "id": "excited",
+    "name": "Excited",
+    "emoji": "🤩",
+    "color": "#FF6F00",
+    "bgColor": "#FFF3E0",
+    "description": "Feeling super thrilled!"
+  },
+  {
+    "id": "scared",
+    "name": "Scared",
+    "emoji": "😨",
+    "color": "#607D8B",
+    "bgColor": "#ECEFF1",
+    "description": "Feeling afraid or nervous."
+  },
+  {
+    "id": "love",
+    "name": "Loved",
+    "emoji": "🥰",
+    "color": "#E91E63",
+    "bgColor": "#FCE4EC",
+    "description": "Feeling warm and cared for!"
+  },
+  {
+    "id": "silly",
+    "name": "Silly",
+    "emoji": "😜",
+    "color": "#4CAF50",
+    "bgColor": "#E8F5E9",
+    "description": "Feeling playful and funny!"
+  }
+]

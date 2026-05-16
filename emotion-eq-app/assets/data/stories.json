@@ -1,0 +1,86 @@
+[
+  {
+    "id": "story1",
+    "situation": "The turtle dropped his favourite toy and looks really sad 😢",
+    "illustration": "🐢",
+    "question": "What would you do?",
+    "options": [
+      { "text": "Help him pick it up ✅", "emoji": "🤝" },
+      { "text": "Walk away 🚶", "emoji": "😶" },
+      { "text": "Laugh at him 😂", "emoji": "😅" }
+    ],
+    "correctIndex": 0,
+    "explanation": "Helping friends when they're sad is so kind! ❤️",
+    "positiveEmoji": "🤝"
+  },
+  {
+    "id": "story2",
+    "situation": "Your friend worked really hard on a drawing and is showing it to everyone 🎨",
+    "illustration": "🎨",
+    "question": "What would you say?",
+    "options": [
+      { "text": "That's ugly!", "emoji": "😒" },
+      { "text": "Wow, I love it! 🌟", "emoji": "😍" },
+      { "text": "So what?", "emoji": "🙄" }
+    ],
+    "correctIndex": 1,
+    "explanation": "Kind words make friends feel wonderful! 🌟",
+    "positiveEmoji": "😍"
+  },
+  {
+    "id": "story3",
+    "situation": "A new kid joins your class and looks nervous and alone 😰",
+    "illustration": "🏫",
+    "question": "What would you do?",
+    "options": [
+      { "text": "Ignore them 😑", "emoji": "😑" },
+      { "text": "Say Hi and smile 😊", "emoji": "👋" },
+      { "text": "Run away 🏃", "emoji": "😅" }
+    ],
+    "correctIndex": 1,
+    "explanation": "Making new friends feel welcome is wonderful! 👋",
+    "positiveEmoji": "👋"
+  },
+  {
+    "id": "story4",
+    "situation": "The lion is really angry because someone took his ball 😡",
+    "illustration": "🦁",
+    "question": "What should the lion do?",
+    "options": [
+      { "text": "Take a deep breath 🌬️", "emoji": "😌" },
+      { "text": "Yell at everyone 😤", "emoji": "😤" },
+      { "text": "Cry and run away 😭", "emoji": "😭" }
+    ],
+    "correctIndex": 0,
+    "explanation": "Taking deep breaths helps us calm down! 🌬️",
+    "positiveEmoji": "😌"
+  },
+  {
+    "id": "story5",
+    "situation": "Your little brother accidentally broke your crayon 🖍️",
+    "illustration": "🖍️",
+    "question": "What would you do?",
+    "options": [
+      { "text": "Hit him 👊", "emoji": "😠" },
+      { "text": "Tell a grown-up kindly 🗣️", "emoji": "😌" },
+      { "text": "Scream and cry 😭", "emoji": "😤" }
+    ],
+    "correctIndex": 1,
+    "explanation": "Talking calmly solves problems better! 🗣️❤️",
+    "positiveEmoji": "🗣️"
+  },
+  {
+    "id": "story6",
+    "situation": "You worked very hard and finally finished your puzzle! 🧩",
+    "illustration": "🧩",
+    "question": "How do you share your happiness?",
+    "options": [
+      { "text": "Keep it to yourself 🤫", "emoji": "🤐" },
+      { "text": "Say thank you to helpers 🙏", "emoji": "🌟" },
+      { "text": "Brag to everyone 😤", "emoji": "😏" }
+    ],
+    "correctIndex": 1,
+    "explanation": "Saying thank you makes everyone feel happy! 🙏🌟",
+    "positiveEmoji": "🙏"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bunny",
+    "name": "Happy Bunny",
+    "emoji": "🐰",
+    "color": "#FF6B9D",
+    "bgColor": "#FFD6E7",
+    "tagline": "Always smiling!",
+    "personality": "cheerful",
+    "encouragement": [
+      "You're doing amazing! 🌟",
+      "Let's go! You've got this! 🐰",
+      "Woohoo! Super star! ⭐"
+    ]
+  },
+  {
+    "id": "turtle",
+    "name": "Shy Turtle",
+    "emoji": "🐢",
+    "color": "#43A047",
+    "bgColor": "#C8E6C9",
+    "tagline": "Kind and careful!",
+    "personality": "gentle",
+    "encouragement": [
+      "Take your time, you can do it! 🐢",
+      "Every step counts! 💚",
+      "I believe in you! 🌿"
+    ]
+  },
+  {
+    "id": "lion",
+    "name": "Brave Lion",
+    "emoji": "🦁",
+    "color": "#FF8F00",
+    "bgColor": "#FFF3E0",
+    "tagline": "Learning to be calm!",
+    "personality": "brave",
+    "encouragement": [
+      "ROAR! You're a champion! 🦁",
+      "Nothing can stop you! 💪",
+      "Let's conquer this! ⚡"
+    ]
+  }
+]
